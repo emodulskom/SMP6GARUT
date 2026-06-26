@@ -1,0 +1,2699 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Search><pages Count="36"><page Index="1"><![CDATA[MODUL DIGITAL
+                M         O         D        U       L        D        I  G         I  T      A        L
+
+
+
+
+
+
+
+                    INFORMATIKA
+                    I   N        F     O         R       M          A        T     I   K        A
+
+
+
+
+
+
+
+                                              KELAS VIII
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                     a
+                                                                                                    d
+
+                                                                                                       s
+                                                                                               C
+
+                                                                                                  r
+                                                                                                 e
+                                                                                                         B
+                                                                                                                  i
+                                                                                                                k
+                                                                                                                    ,
+                                                                                                                   r
+                                                                                                            r
+                                                                                                           e
+                                                                                                               i
+                                                                                                              p
+                                                                                             ,
+                                                                               l
+                                                                              p
+                                                                                 n
+                                                                                i
+                                                                             i
+                                                                        D
+                                                                        Disiplin Belajar, Cerdas Berpikir,
+                                                                           s
+                                                                          i
+
+                                                                                          j
+                                                                                          a
+                                                                                            r
+                                                                                        a
+                                                                                    B
+                                                                                      e
+                                                                                       l
+                                                                                             U  n g g u l   B e r s a m a !
+                                                                                             Unggul Bersama!]]></page><page Index="2"><![CDATA[KATA PENGANTAR
+
+
+
+
+
+
+               Puji syukur kami panjatkan ke hadirat Tuhan Yang Maha Esa atas
+
+        selesainya penyusunan Elektronik Modul Digital Pada Mata Pelajaran
+
+        Informatika  untuk siswa Kelas VIII  SMP 6 Garut.
+
+                    Modul  digital  ini  hadir  sebagai  media  pembelajaran  yang
+
+        membahas  materi  Sistem  Komputer  secara  lengkap  dan  mudah
+        dipahami.  Kami  percaya  bahwa  belajar  Informatika  akan  lebih
+
+        menyenangkan  jika  siswa  dapat  memahami  langsung  cara  kerja
+
+        perangkat yang mereka gunakan sehari-hari.
+
+        Melalui modul ini, kalian akan diajak untuk:
+
+             Komponen  Sistem  Komputer  mengenal  hardware,  software,  dan
+             brainware.
+
+             Pengalamatan Memori memahami sistem heksadesimal dan cara
+
+             komputer menyimpan data.
+
+             Cara Kerja CPU mengenal gerbang logika dan proses perhitungan
+
+             dalam komputer.
+             Pengolahan Data dari input, proses, hingga output.
+
+
+
+
+        Gunakan  tombol  navigasi  yang  tersedia  untuk  berpindah  halaman,
+        menonton video, atau mengisi kuis interaktif.
+
+        Kami  berharap  modul  ini  membuat  pembelajaran  Informatika  lebih
+
+        menyenangkan dan mudah dipahami.
+
+
+
+        Selamat  belajar!  Jadilah  generasi  yang  Cerdas  Berteknologi,  Kreatif
+
+        Berinovasi, dan Siap Menghadapi Era Digital!
+                                                                                       Garut,  18 Mei 2026
+
+
+
+
+
+                                                                                                   Penyusun
+
+        gx
+
+
+                                                           ii]]></page><page Index="3"><![CDATA[P P E T U  N  J U  K    P E N  G  G  U  N   A  A  N
+                                                   K
+                                                       P
+
+                                                U
+                                        U
+                                           N
+                                              J
+                                                                        N
+                                                                     U
+                                                                               A
+                                                                            A
+                                                            N
+                                                          E
+                                                                  G
+                                                               G
+                                     T
+                                PETUNJUK PENGGUNAANN
+                                  E
+         Tips Belajar dengan E-Module Digital Ini:
+            1.Bacalah materi secara urut dari halaman awal hingga akhir.
+           2.Jika ada kata yang sulit, buka Glosarium di halaman Akhir.
+           3.Kerjakan quizz di setiap akhir materi.
+
+           4.Jangan lupa mengerjakan Kuis untuk menguji pemahamanmu.
+
+           5.Tonton video yang tersedia agar belajar lebih seru!
+
+
+
+         Ikon Fungsi:
+
+
+                   Tombol Home: Klik untuk kembali ke Daftar Isi.
+
+                  Tombol Audio: Klik untuk mendengarkan penjelasan suara.
+
+                  Tombol Video: Klik untuk memutar video pembelajaran.
+                   Tombol Kuis: Klik untuk mengerjakan Quis interaktif.
+
+                   Tombol Glosarium berbasis AI: Klik untuk menanyakan seputar kata
+                   yang sulit/kurang dipahami
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                              III]]></page><page Index="4"><![CDATA[PENDAHULUAN
+
+
+
+
+
+
+
+
+
+                      Di  era  digital  saat  ini,  kita  hidup  dalam  dunia  yang  berubah  dengan
+          sangat  cepat.  Teknologi  informasi  berkembang  begitu  pesat,  mulai  dari
+
+          komputer  sederhana  hingga  sistem  canggih  yang  mampu  memproses
+          miliaran  data  dalam  hitungan  detik.  Perangkat  yang  kita  gunakan  sehari-
+
+          hari,  seperti  ponsel,  laptop,  dan  tablet,  semuanya  bekerja  berdasarkan
+          prinsip dasar sistem komputer yang sudah seharusnya kita pahami.
+
+
+
+          Sayangnya, masih banyak dari kita yang setiap hari memakai teknologi tapi
+
+          tidak  tahu  apa  yang  sebenarnya  terjadi  di  dalamnya.  Padahal  kalau  kita
+          mau  sedikit  belajar  lebih  dalam,  ternyata  cara  kerja  komputer  itu  cukup
+          menarik.  Mulai  dari  bagaimana  data  masuk  sebagai  input,  diproses  oleh
+
+          CPU  lewat  gerbang  logika,  disimpan  di  memori  dengan  sistem
+          pengalamatan  heksadesimal,  sampai  akhirnya  muncul  sebagai  output  di
+
+          layar yang kita lihat sehari-hari.
+
+
+
+          Lewat modul digital ini, kita akan belajar bareng tentang sistem komputer
+          mulai dari dasarnya. Kita akan kenalan dengan tiga komponen utamanya,
+
+          yaitu  perangkat  keras  (hardware),  perangkat  lunak  (software),  dan
+          pengguna  (brainware),  yang  satu  sama  lain  saling  melengkapi  dan  tidak
+          bisa  dipisahkan.  Selain  itu,  kita  juga  akan  belajar  cara  komputer
+
+          menyimpan  data  lewat  pengalamatan  memori,  serta  bagaimana  CPU
+          bekerja menggunakan gerbang logika seperti AND, OR, NOT, dan lainnya.
+
+
+
+          Semua ini penting dipahami supaya kita bisa pakai teknologi dengan lebih
+
+          sadar,  bukan  sekadar  ikut-ikutan.  Mari  buktikan  bahwa  "Garut  Cerdas
+          Berteknologi,  Indonesiaku  Maju  Berdaya"  bukan  cuma  tulisan  di  spanduk,
+
+          tapi benar-benar jadi semangat kita sebagai generasi yang melek teknologi.
+
+
+          Selamat  belajar  dan  selamat  berpetualang  mengenal  dunia  Sistem
+
+          Komputer!
+
+
+
+
+
+
+
+
+
+
+
+                                                             iv]]></page><page Index="5"><![CDATA[M
+                                                     U
+                                                 M
+
+                                         S
+                                            I
+                                              U
+                     INFORMASI UMUM
+                               R
+                                  M
+                                      A
+                            O
+                     I
+                       N
+                          F
+                      INFORMASI UMUM
+       A. Identitas Modul
+            Nama Penyusun            : Riska Dwi Kurniatina
+            Sekolah                            : SMP 6 Garut
+            Mata Pelajaran               : Informatika
+            Fase/Kelas                       : D / VIII
+
+            Alokasi Waktu                : 3 Pertemuan (3 x 65 Menit)
+
+            Media Pembelajaran     : Elektronik Modul Digital Sistem Komputer
+
+                                                          berbasis Kehidupan Sehari hari
+
+            Elemen CP                       : Sistem Komputer
+            Materi Pokok                  : Sistem Komputer dan Cara Kerjanya
+
+           Pertemuan 1                     : Komponen Perangkat Keras dan Perangkat
+
+                                                          Lunak dalam Sistem Komputer
+
+           Pertemuan 2                     : Pengalamatan Memori dan Sistem Bilangan
+
+                                                          Heksadesimal
+
+           Pertemuan 3                     : Central Processing Unit (CPU) dan Gerbang
+                                                          Logika dalam Kehidupan Sehari-hari
+
+          Model Pembelajaran       : Discovery Learning, Problem Based Learning
+
+                                                         dan Project Based Learning
+
+          Profil Pelajar Pancasila   : 1. Beriman, Bertakwa kepada Tuhan YME
+
+                                                        dan Berakhlak Mulia, 2. Berkebhinekaan
+
+                                                        3. Bernalar Kritis, 4. Kreatif dan
+                                                        5. Gotong Royong
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                 v]]></page><page Index="6"><![CDATA[R
+                                  O
+                                                             M
+                                        M
+                               F
+                            N
+                                            A
+                                                          U
+                                               S
+                           INFORMASI UMUM
+                           I
+                                                 I
+                                                       M
+                                                    U
+
+                           INFORMASI UMUM
+          B. Capaian Pembelajaran
+                    Informatika  merupakan  usaha  sadar  dan  terencana  untuk
+          mewujudkan  suasana  belajar  yang  aktif  dan  menyenangkan,  agar
+          peserta       didik      dapat       mengembangkan               potensi       dirinya       dalam
+          memahami  teknologi  digital.  Melalui  pembelajaran  ini,  peserta  didik
+          diharapkan memiliki kecerdasan berpikir logis, kreativitas, kemandirian,
+
+          serta  keterampilan  digital  yang  berguna  bagi  dirinya,  masyarakat,  dan
+
+          bangsa di era modern.
+          Informatika  menumbuhkembangkan  kompetensi  pengetahuan,  sikap,
+
+          dan  keterampilan  peserta  didik  dalam  memahami  dan  menggunakan
+
+          teknologi  secara  cerdas  dan  bertanggung  jawab.  Kompetensi  tersebut
+          dibangun melalui pembelajaran yang menghubungkan materi dengan
+
+          pengalaman nyata peserta didik dalam kehidupan sehari-hari.
+
+
+
+          Pada Fase D (Kelas VII), peserta didik diharapkan mampu:
+
+           Elemen Sistem Komputer:
+
+                    Peserta  didik  mampu  mengenal  dan  mengidentifikasi  tiga
+          komponen  utama  sistem  komputer,  yaitu  perangkat  keras  (hardware),
+
+          perangkat  lunak  (software),  dan  pengguna  (brainware).  Peserta  didik
+
+          juga  mampu  memahami  bagaimana  setiap  komponen  bekerja  sama
+          membentuk  satu  sistem  yang  utuh.  Melalui  pengamatan  terhadap
+
+          teknologi  di  sekitarnya  seperti  ponsel,  laptop,  dan  perangkat  pintar
+
+          lainnya, peserta didik diharapkan mampu menjelaskan fungsi masing-
+          masing  komponen  dan  menggunakannya  dengan  bijak  dalam
+
+          kehidupan sehari-hari.
+
+          Elemen Pengolahan Data dan Informasi:
+                    Peserta didik mampu memahami alur pengolahan data mulai
+
+          dari  input,  proses,  hingga  output,  serta  menganalisis  bagaimana
+
+          komputer mengolah informasi secara sistematis. Peserta didik juga
+
+          mampu mengenal cara kerja Central Processing Unit (CPU) sebagai
+
+
+
+                                                                vi]]></page><page Index="7"><![CDATA[otak komputer, termasuk peran Control Unit (CU), Arithmetic Logic Unit (ALU), dan
+          register, serta memahami bagaimana gerbang logika seperti AND, OR, NOT, NAND, NOR,
+
+          XOR, dan XNOR bekerja dalam membentuk rangkaian sirkuit untuk melakukan
+          perhitungan di dalam komputer.
+
+
+          C. Tujuan Pembelajaran
+          Pertemuan 1 — Mengenal Komponen Sistem Komputer
+
+          Setelah pembelajaran, peserta didik mampu:
+            1.Menyebutkan minimal 5 komponen perangkat keras komputer beserta fungsinya,
+              seperti prosesor, memori, hard disk, monitor, dan keyboard.
+            2.Membedakan perangkat keras (hardware), perangkat lunak (software), dan pengguna
+              (brainware) dengan benar.
+            3.Memberikan contoh perangkat input, output, pemrosesan, dan penyimpanan yang
+              ada di sekitar mereka, seperti touchscreen pada ponsel, antena smartphone, dan
+
+              cloud storage.
+            4.Mengidentifikasi jenis-jenis perangkat lunak mulai dari sistem operasi (Windows,
+              Android, iOS) hingga aplikasi sehari-hari seperti Google Chrome, WhatsApp, dan
+              Canva.
+          Pertemuan 2 — Memahami Cara Kerja dan Pengalamatan Memori Komputer
+            1.Setelah pembelajaran, peserta didik mampu:
+
+            2.Menjelaskan alur kerja komputer mulai dari input, proses, penyimpanan, hingga
+              output dengan menganalogikannya seperti sistem pencernaan manusia.
+            3.Memahami konsep sistem bilangan heksadesimal dan melakukan konversi bilangan
+              antara biner, desimal, dan heksadesimal.
+            4.Menjelaskan mekanisme pengalamatan memori menggunakan alamat segmen dan
+              alamat offset, serta menentukan alamat fisik dari sebuah data.
+            5.Menganalisis contoh pengolahan data dalam kehidupan sehari-hari seperti
+
+              penggunaan ATM, ponsel, dan aplikasi belajar yang semuanya berjalan di atas sistem
+              komputer.
+          Pertemuan 3 — CPU, Gerbang Logika, dan Interaksi Manusia dengan Komputer
+            1.Setelah pembelajaran, peserta didik mampu:
+            2.Menjelaskan fungsi CPU sebagai otak komputer beserta tiga komponen utamanya
+              yaitu Control Unit (CU), Arithmetic Logic Unit (ALU), dan register.
+
+            3.Mengenal tujuh jenis gerbang logika (AND, OR, NOT, NAND, NOR, XOR, XNOR) dan
+              melengkapi tabel logikanya.
+            4.Menganalisis output dari sebuah rangkaian gerbang sirkuit berdasarkan input yang
+              diberikan.
+            5.Menjelaskan bagaimana manusia berinteraksi dengan komputer melalui berbagai
+              perangkat digital dalam kehidupan sehari-hari.
+            6.Menerapkan sikap bijak dan bertanggung jawab dalam menggunakan teknologi.
+
+
+
+
+
+
+
+
+                                                                vii]]></page><page Index="8"><![CDATA[D. Pemahaman Bermakna
+
+          1.Komputer tidak bisa bekerja sendiri — hardware, software, dan
+
+            brainware harus saling melengkapi agar sistem berjalan dengan
+            baik.
+
+         2.Semua data yang kita simpan di perangkat punya alamat memori
+
+            tersendiri yang ditulis dalam sistem heksadesimal, itulah cara
+
+            komputer "mengingat" segalanya.
+
+         3.Semakin paham cara kerja teknologi, semakin cerdas kita dalam
+
+            menggunakannya.
+
+
+
+       E. Pertanyaan Pemantik
+
+               Apa  fungsi  dari  sistem  komputer?  Bagaimana  mekanisme  yang
+
+       terjadi  dalam  sistem  komputer  sehingga  dapat  mengolah  data
+
+       masukan (input) yang diberikan dan kemudian menghasilkan keluaran
+
+       (output)?
+
+
+
+       F. Sarana dan Prasarana
+
+          1.Perangkat Keras : Laptop/Komputer, Proyektor, Smartphone
+
+         2.Perangkat Lunak :  E-Modul Digital , Browser Internet
+
+            (Chrome/Firefox), Aplikasi Pembaca QR Code
+         3.Akses Internet : Diperlukan untuk mengakses video, mengisi
+
+            Google Form evaluasi, dan mengunduh Flipbook
+
+         4.Bahan Ajar : Alat Tulis,Buku
+
+         5.Sumber Belajar : E-Modul Digital, Buku Paket Informatika Kelas VIII
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                               viii]]></page><page Index="9"><![CDATA[G. Target Peserta Didik
+
+            1.Jenjang : SMP/MTs Kelas VIII
+
+           2.Jumlah Maksimal  : 32 peserta didik per kelas
+
+           3.Karakteristik : Reguler / Inklusif
+
+           4.Diferensiasi :
+
+              Konten  :  Materi  Sistem  Komputer  disajikan  dalam  bentuk  teks,
+              gambar perangkat keras dan lunak, video cara kerja CPU, dan kuis
+
+              Proses  :  Kegiatan  pembelajaran  bervariasi  mulai  dari  diskusi
+
+              komponen             sistem        komputer,           latihan        konversi         bilangan
+
+              heksadesimal,  hingga  analisis  rangkaian  gerbang  logika  secara
+
+              berkelompok.
+              Produk : Peserta didik dapat memilih produk akhir berupa poster
+
+              digital  cara  kerja  sistem  komputer,  infografis  alur  input-proses-
+
+              output,  atau  video  pendek  yang  menjelaskan  fungsi  komponen
+
+              komputer dalam kehidupan sehari-hari.
+
+
+
+          H. Kata Kunci
+
+               Materi  Sistem  Komputer  mencakup  kata  kunci  utama  yaitu
+
+         perangkat  keras  (hardware),  perangkat  lunak  (software),  dan
+
+         pengguna  (brainware).  Selain  itu,  peserta  didik  akan  mengenal  alur
+
+         input, proses, dan output, cara kerja CPU dengan gerbang logikanya,
+         serta  sistem  heksadesimal  dan  pengalamatan  memori  yang
+
+         digunakan komputer dalam menyimpan dan mengolah data.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                 ix]]></page><page Index="10"><![CDATA[D  A  F T A  R    I S I
+                                                       DAFTAR ISI
+                                                       DAFTAR ISI
+
+
+
+
+
+
+            Cover...................…………………………………….......................................……...............i
+
+            Kata Pengantar.......………………………………………...............................................ii
+
+            Petunjuk Penggunaan......……………………………………….................................iii
+
+            Pendahuluan..........………………………………………................................................iv
+
+            Informasi Umum.......……………………………………….........................................…v
+            A. Identitas Modul…………………………………………….......................................................v
+
+            B. Capaian Pembelajaran..............................………………………………………………......vi
+
+            C. Tujuan Pembelajaran.......................................……………………………………………..vii
+
+            D. Pemahaman Bermakna…………………………………………………………………………….vii
+
+            E. Pertanyaan Pemantik…………………………………………………………………………………viii
+            F. Sarana dan Prasarana…………………………………………………………………………………viii
+
+            G. Target Peserta Didik………………………………………………………………………………………ix
+
+            H. Kata Kunci………………………………………………………………………………………………………….ix
+
+            Daftar isi.................................................................…………………………………………x
+
+            Peta Konsep.......…………………………………............................................................1
+
+            Pertemuan 1
+            Subjudul : Komponen Sistem Komputer.........................…….…………..2
+
+            A. Apa itu Sistem Komputer.......……………………………………………………………………..3
+
+            B. Komponen Perangkat Keras (Hadware)…………………………….........………..4
+
+            C. Komponen Perangkat Lunak (Software)…………………………….…………….…5
+
+                 a). Sistem Operasi .................................................................................................6
+
+                 b). Perangkat Lunak Aplikasi .........................................................................7
+                 c). Perangkat Lunak Pemrogram…..………............................................….....8
+
+            Saatnya mengerjakan Kuis……………….......................……………………………..9
+
+            Pertemuan 2
+
+            Subjudul : Pengalamatan Memori .....................................................…10
+
+            A.Sistem Heksadesimal.................................................................…………….......…..11
+            B. Pengalamatan memori dengan  Heksadesimal?…………….…………….12
+
+
+
+
+
+                                                                 x]]></page><page Index="11"><![CDATA[D  A  F T A  R    I S I
+                                                       DAFTAR ISI
+                                                       DAFTAR ISI
+
+
+
+
+
+
+
+             saatnya mengerjakan  dan Kuis………………………………………….............…13
+
+             Pertemuan 3
+
+             Subjudul : Central Prosesor Unit ...........................................................14
+
+             Saatnya mengerjakan LKPD dan Kuis…………………………………..…………15
+             Glosarium………………………………………………………………………………………….…….…16
+
+             Daftar Pustaka…………………………………………………………………………………….……17
+
+             Penyusun………………………………………………………………………………………………..…18
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                xi]]></page><page Index="12"><![CDATA[N
+                                                             O
+                                                           K
+                                                                        P
+                                                                      E
+                                                                    S
+
+                                                  E
+                                                P
+                                                PETA KONSEP
+                                                       A
+                                                    T
+                                                PETA KONSEP
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                            1]]></page><page Index="13"><![CDATA[E
+                                      M
+                                T
+                          E
+                             R
+
+                                                       1
+                                                  N
+                                           U
+                                               A
+                       P P
+                       PERTEMUAN 1
+                                                       1
+                                T
+                                                  N
+                                   E
+
+                                      M
+                          E
+                                           U
+                                               A
+                             R
+                       Subjudul: Silih Asah -
+
+                       S S u b  j u  d  u   l :   S i l i h   A s a  h    -
+                                             :
+                                                S
+                                                   i
+
+                                                    l
+                                                                     h
+                                                                  a
+                                                                         -
+
+                                                               s
+                                                       h
+                                                      i
+                                                            A
+
+                                     d
+                          u
+                                        u
+                                j
+                             b
+                                  u
+                                            l
+
+
+                       B B e l a  j a  r   d a  r  i   R . A  .   L a s  m    i n i n  g  r a  t
+                       Belajar dari R.A. Lasminingratt
+                                                                               n
+                                                                                       g
+                                                                                    n
+                                                              .
+
+                                                                                          r
+                                                                L
+                                                                      s
+                                                                                  i
+                                                                         m
+                          e
+                                                                   a
+                                                                              i
+                             l
+                                       r
+                                                                                            a
+
+                                                   i
+                                          d
+                                             a
+                                                r
+
+                                                         .
+                                  j
+                               a
+                                                          A
+                                                     R
+                                   a
+
+                                              Video 1.1 Sistem Komputer
+                        (sumber: https://youtu.be/Yp7dY7vDOxw?si=OZ6ryIqPGwzgxILi)
+      Setelah belajar, aku bisa:
+      ✅ Menyebutkan 3 contoh Sistem Komputer.
+      ✅ Menyebutkan apa saja yang ada dalam Sistem Komputer.
+      ✅ Menjelaskan arti CPU.
+
+
+
+
+
+
+
+                                                             2]]></page><page Index="14"><![CDATA[S
+
+                                  S
+                                I
+                           .
+                                                                         R
+                                                                   T
+                       A
+                       A. SISTEM KOMPUTER
+                                    T
+                                                                      E
+                                                       M
+                                                               U
+                                                            P
+                                                   O
+                                          M
+                                       E
+                                                K
+
+                       A. SISTEM KOMPUTER
+
+                Sebuah  sistem  komputer  terdiri  atas  tiga  komponen,  yakni  perangkat
+        keras  (hardware),  perangkat  lunak  (software),  dan  pengguna  (brainware).
+        Alur kerja sistem komputer dapat dianalogikan dengan sistem pencernaan
+        manusia. Ketika lapar, manusia akan makan makanan yang tersedia, hal ini
+        bisa  dianalogikan  sebagai  masukan  data  bagi  komputer.  Setelah  masuk
+
+        dari  mulut,  kemudian  makanan  berjalan  ke  kerongkongan,  dan  seluruh
+        kandungan  yang  ada  dalam  makanan  seperti  protein,  karbohidrat,  dan
+
+        sebagainya akan dipecah dan dipisahkan di lambung. Sama halnya, ketika
+        data sudah masuk, langkah selanjutnya akan diproses di alat pemrosesan.
+
+        Ketika makanan lepas dari lambung, selanjutnya, masuk ke usus halus. Sisa
+
+        makanan yang tidak dapat diproses akan dibuang atau dikeluarkan. Proses
+        yang sama terjadi ketika data sudah diproses, selanjutnya, disimpan di alat
+        penyimpanan.  Setelah  data  selesai  disimpan,  hasilnya  berupa  informasi
+
+        dapat  dikeluarkan  menuju  ke  alat  keluaran.  Alur  ini  ditunjukkan  pada
+
+        Gambar.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                    Gambar 1.2 Proses dalam Sistem Komputer
+
+
+          1.Perangkat Keras (Hardware)
+
+
+               Perangkat keras merupakan peralatan fisik dari sebuah
+         komputer yang dapat disentuh dan dipindahkan. Perangkat
+        keras terdiri atas empat bagian, yakni, perangkat bagian masukan
+         (input), perangkat bagian keluaran (output), perangkat bagian pemrosesan
+        (processing), dan perangkat bagian penyimpanan (Storage).
+
+
+
+
+
+
+                                                            3]]></page><page Index="15"><![CDATA[u
+                                                     B
+
+                                                            d
+                                                                     a
+                                                                  y
+                                                               a
+                                     n
+                                  e
+                             M
+                                        g
+                                                 a
+                                              p
+                                           a
+                                                                                              u
+                                                                                            r
+                                                                                         e
+                                                                                                 b
+                                                                                                           ?
+                                                                                                       h
+                                                                                                    a
+                                                                             i
+                                                                         B
+
+                                                                              s
+                                                                                     B
+
+                                                                                 a
+                       B
+                       B. Mengapa Budaya Bisa Berubah?
+
+                          .
+                       B. Mengapa Budaya Bisa Berubah?
+           Contoh  yang  populer  dari  perangkat  bagian  masukan  (input)  ialah
+         tetikus  (mouse)  dan  papan  ketik  (keyboard).  Contoh  lainnya  seperti
+         microphone untuk memasukkan suara ke komputer. Ada sensor layar
+         sentuh  (touch  screen)  yang  juga  menjadi  alat  input  untuk  ponsel
+         pintar  (smartphone)  atau  jam  pintar  (smartwatch)  yang  ditunjukkan
+         pada  Gambar  4.3.  Contoh  perangkat  pintar  untuk  alat  masukan
+         lainnya       seperti       smartwatch            dengan         sensor       giroskop         untuk
+         menangkap  gerakan  tangan,  atau  smart  tv  yang  memiliki  sensor
+         inframerah (infrared) untuk ditangkap remote control.
+
+
+
+
+
+
+
+
+
+
+
+           Adapun  untuk  perangkat  keluaran,  contoh  yang  umum  ialah
+
+         monitor,  speaker,  dan  printer.  Contoh  lainnya  ialah  antena  pada
+
+         ponsel  pintar  yang  mungkin  jarang  kita  sadari,  seperti  ditunjukkan
+         pada  Gambar  4.4.  Antena  tersebut  menghasilkan  keluaran  berupa
+
+         gelombang  radio  yang  dapat  diterima  oleh  BTS  (Base  Transceiver
+         Station) dari provider telekomunikasi. Jika kalian melihat robot yang
+
+         dapat bergerak, aktuator lengan (arm actuator) yang ada pada robot
+         tersebut        juga      dapat        berlaku        sebagai        alat     keluaran,         yakni
+
+         menghasilkan  gerakan  mekanis.  Contoh  lainnya  ialah  saat  kalian
+
+         menggunakan sebuah remote untuk mematikan atau menghidupkan
+         sebuah  perangkat,  misalnya  tv,  AC,  dan  bahkan  untuk  membuka
+
+         pintu pagar.
+
+
+
+
+
+
+
+
+
+                                                            4]]></page><page Index="16"><![CDATA[C  .   D a  m    p   a  k    B a  i k    d a  n     B u   r u  k    P  e  r u  b  a  h   a  n
+                    C. Dampak Baik dan Buruk Perubahan
+                    C. Dampak Baik dan Buruk Perubahan
+
+
+
+
+
+        Bagian utama dari perangkat pemrosesan ialah prosesor yang berfungsi
+
+     sebagai  otak  dari  sebuah  komputer  seperti  pada  Gambar  4.5.  Prosesor
+     terdiri atas tiga bagian berikut.
+
+        1.Unit kontrol (Control Unit): merupakan bagian prosesor yang bertugas
+
+          untuk mengendalikan perangkat yang terpasang pada komputer, dari
+          alat input, output, dan penyimpanan.
+
+        2.Unit aritmatika dan logika (Arithmetic Logic Unit): merupakan bagian
+          prosesor yang dapat mengolah data aritmatika dan data logika.
+
+        3.Register: merupakan sebuah memori kecil dengan kecepatan yang
+
+          sangat tinggi yang digunakan untuk menyimpan data sementara
+          yang sedang diproses.
+
+      Ketika kalian bermain game yang meminta kalian
+
+     menggerakkan ka rakter atau objek di layar
+     dengan mouse atau ketukan papan kunci,
+
+     komponen dalam alat pemrosesan inilah yang
+
+     dapat memproses gerakan mouse dan ketukan jari
+     pada keyboard yang kalian lakukan agar permainan
+
+     dapat berjalan.Contoh lain ialah ketika kalian suka
+     mendengarkan musik melalui aplikasi                       Gambar 4.5 Processor
+
+     pada  Smartphone  di  ponsel,    alat  pemrosesan  ini  yang  akan  membaca
+
+     daftar  lagu  (playlist)  yang  sudah  disusun,  lalu  mengirimkan  sinyal  suara
+     ke  earphone  atau  headset  sehingga  kalian  dapat  mendengarkan
+
+     musiknya.  Komponen  alat  pemrosesan  ini  juga  yang  dapat  mampu
+     memproses  gerakan  swipe  jari  kalian  ketika  membuka  aplikasi  sosial
+
+     media, hingga melakukan unggahan foto ke teman-teman atau follower
+
+     kalian.  Contoh  komponen  komputer  yang  lainnya  ialah  power  supply,
+     baterai  CMOS  (Complementary  Metal  Oxide  Semiconductor),  hard  disk,
+
+     dan sebagainya.
+
+
+
+
+
+
+
+
+
+
+
+                                                            5]]></page><page Index="17"><![CDATA[i
+                                                           t
+                                                        a
+                                                              f
+                                                                   R
+
+                                                                :
+                                                     r
+                                         I
+
+                                     h
+                                           n
+                                                    i
+                                                 p
+                                              s
+                                                                      .
+                                                                                                 n
+                                                                                                i
+                                                                                             n
+                                                                                                     g
+                                                                                                             t
+                                                                                                          a
+                                                                                                        r
+                                                                                           i
+
+                                                                           .
+                                                                        A
+                                                                              L
+                                                                                      m
+                                                                                    s
+                                                                                 a
+                        .
+
+                    D
+                    D. Kisah Inspiratif: R.A. Lasminingrat
+                               s
+                                  a
+                          K
+                              i
+                    D. Kisah Inspiratif: R.A. Lasminingrat
+                    ( 1 8  4  3  - 1 9  4  8  )
+                    (1843-1948)
+                    (1843-1948)
+             Untuk menyimpan salinan isi flashdisk atau harddisk agar kalau rusak
+        data penting di dalamnya tetap selamat, kita bisa mencoba penyimpanan
+        awan atau cloud computing. Di lingkungan cloud computing, kita dapat
+        menyimpan  data,  mengaksesnya  melalui  jaringan  internet  pada  ponsel
+        pintar,  atau  laptop  di  lokasi  yang  berbeda-beda.  Dengan  penyimpanan
+        awan, kita dapat melakukan editing data dalam waktu bersamaan melalui
+        aplikasi pengolah angka, misalnya. Lalu, hasilnya akan disimpan di media
+        penyimpanan  awan  secara  otomatis,  seperti  Google  Drive,  One  Drive,
+        DropBox,         dan      sebagainya.          Selain       mengamankan               data,      tempat
+        penyimpanan di awan memungkinkan kita berkolaborasi untuk mengedit
+        file yang sama.
+           2.Perangkat Lunak (Software)
+
+
+
+
+
+
+
+
+
+
+              Software terdiri atas tiga kategori, yaitu sistem operasi, perangkat lunak
+
+        aplikasi, dan perangkat lunak pemrograman. Software berisi perintah atau
+        instruksi untuk menjalankan komputer. Tanpa adanya software, komputer
+
+        tidak dapat difungsikan. Sistem operasi merupakan salah satu perangkat
+
+        lunak sistem yang paling penting. Pada bagian ini, perangkat lunak sistem
+        yang dibahas hanya sistem operasi.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                            6]]></page><page Index="18"><![CDATA[A. Sistem Operasi
+
+     Sistem operasi merupakan sekumpulan program yang ditulis untuk
+
+     melayani program-program lain berinteraksi dengan perangkat keras.
+
+     Contoh umum dari software sistem operasi adalah untuk PC antara lain
+
+     Windows, Linux, DOS (Disk Operating Systems), Unix, Solaris, MacOS,
+
+     sedangkan untuk ponsel antara lain Android, iOS. Sistem operasi mendasari
+
+     kinerja perangkat lunak lainnya. Sistem operasi berfungsi untuk melakukan
+
+
+     kontrol dan manajemen sumber daya (resource) yang dimiliki hardware dan
+     software komputer, manajemen proses, dan mengawasi serta melindungi
+
+
+     jalannya sebuah program. Cara kerja sistem operasi setelah pengguna
+
+     memberikan perintah untuk menjalankan sebuah program adalah :
+
+        1. Mengirim data file atau bisa juga instruksi dari program tersebut ke
+
+          memori.
+
+       2.Kemudian setelah program dijalankan, maka program tersebut akan
+
+          meminta sistem operasi untuk menyalin data yang diperlukan dari disk
+
+          menuju memori.
+
+       3.Lalu sistem operasi akan menjalankan kontrol terhadap program
+
+          tersebut, dan melanjutkan ke proses sistem komputasi yang diinginkan
+
+
+          pengguna
+
+       4.Ketika proses sistem komputasi sudah selesai, maka hasilnya dapat
+
+          disajikan di alat keluaran, seperti monitor.
+
+     B.  Perangkat Lunak Aplikasi
+
+           Perangkat lunak aplikasi, atau biasa disingkat menjadi aplikasi.
+
+     merupakan perangkat lunak yang dijalankan pada sistem operasi. Aplikasi
+
+     adalah program komputer siap pakai yang dikembangkan untuk memenuhi
+
+     kebutuhan yang spesifik. Berbagai contoh program aplikasi di antaranya
+
+     seperti berikut.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                            7]]></page><page Index="19"><![CDATA[a
+                                 m
+                                         h
+                                               m
+                                            a
+                              e
+                    E
+                    E. Memahami Silih Asah
+                       .
+                         M
+
+                                                    i
+                                                                   A
+
+                                                                      s
+                                                                            h
+                                                                         a
+                                                              h
+                                                       S
+
+                                                          i
+                                                             i
+                                                           l
+                    E. Memahami Silih Asah
+                1.Pengolah kata (word processor) : Notepad, Wordstar, Microsoft Word,
+                 Word Perfect, AmiPro, dan sebagainya
+               2.Pengolah lembar kerja (spreadsheet) : Lotus123, Microsoft Excel,
+                 QuattroPro, OpenOffice Calc, dan sebagainya
+               3. Pengolah basis data (database) : Microsoft Access, dBase, MySQL, SQL
+                 Server, dan sebagainya
+               4.Presentasi: Microsoft PowerPoint, LibreOffice Impress, Powtoon dan
+                 sebagainya
+               5.Peramban internet dan aplikasi pesan: Microsoft Edge, Google
+                 Chrome, Opera Mini, Whatsapp, Zoom, Google Meet, Cisco Webex,
+                 Telegram, dan sebagainya
+               6.Desain grafis: CorelDraw, PhotoShop, Canva, Pixlr, PicsArt, Adobe
+                 Illustrator, dan sebagainya • Multimedia: GOM Player, iTunes, dan
+                 sebagainya
+
+
+             C.Perangkat Lunak Pemrograman
+
+                  Jika perangkat lunak aplikasi dirancang untuk pengguna, dan sistem
+             operasi  dirancang  untuk  komputer  atau  perangkat  seluler,  perangkat
+             lunak  pemrograman  ditujukan  untuk  programmer  dan  pengembang
+
+             komputer  yang  menulis  kode  sumber.  Perangkat  lunak  pemrograman
+             adalah  program  yang  digunakan  untuk  menulis,  mengembangkan,
+             menguji,  dan  men-debug  program  perangkat  lunak  lainnya.  Contoh
+             perangkat lunak pemrograman adalah C++, Visual Basic, Scratch, Python,
+
+             Pascal, dan sebagainya.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                            8]]></page><page Index="20"><![CDATA[Ayo Berlatih!!
+
+
+
+
+
+
+
+
+
+
+
+
+     Kalian  akan  bermain  untuk  menyelesaikan
+     soal  dalam  bentuk  kuis  terkait  fungsi  sistem
+     komputer  yang  disediakan  oleh  guru  kalian
+     untuk  interaksi  pembelajaran  dalam  bentuk
+     kuis.
+
+
+
+
+
+
+
+
+
+
+
+
+                                                        Klik Ikon QUIZ disamping ini
+                                                        Klik Ikon QUIZ disamping ini
+                                                        K l i k   I k o n   Q U   I Z   d i s a m  p  i n g   i n i
+                                                        Klik Ikon QUIZ disamping ini
+                                                           untuk mengerjakan Kuis
+                                                           untuk mengerjakan Kuis
+                                                           u  n  t u k    m  e  n g  e r j a k  a n    K u i s
+                                                           untuk mengerjakan Kuis
+                                                                                        b
+                                                                                           a
+                                                                                       i
+                                                                                   p
+                                                                                     r
+                                                                                              d
+                                                                                                    !
+                                                                                                     !
+                                                                                                   .
+                                                                                                i
+                                                                                                  .
+                                                                    secara pribadi..!!
+                                                                      e
+                                                                    s
+                                                                    secara pribadi..!!
+                                                                    secara pribadi..!!
+                                                                               a
+
+                                                                             r
+                                                                        c
+                                                                           a
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                            9]]></page><page Index="21"><![CDATA[PERTEMUAN 2
+                           P P E R  T  E  M    U   A  N     2
+                                    T
+                                       E
+                              E
+                                 R
+                                                      N
+
+                                                           2
+                                          M
+                                               U
+                                                   A
+                           P P e n   g a  l a  m    a  t a  n    M   e  m    o  r  i
+                              e
+                                 n
+                                                    a
+                                                                                r
+                           Pengalamatan Memorii
+                                          l
+                                            a
+                                       a
+                                               m
+                                     g
+                                                                 M
+
+                                                            n
+                                                                             o
+                                                                        m
+                                                                     e
+                                                         a
+                                                       t
+              Ketika  kalian  menggunakan  komputer,  ada  kalanya  kalian  perlu
+        menyimpan pekerjaan kalian supaya masih bisa dibuka di waktu yang
+        lain.  Proses  ini  biasanya  dilakukan  pada  perangkat  penyimpanan,
+        salah  satunya  hard  disk.  Nah,  untuk  melakukan  penyimpanan  data,
+        perlu  mekanisme  yang  disebut  pengalamatan  memori  (memory
+        addressing).  Komputer  sering  menampilkan  alamat  memori  dalam
+        sistem  bilangan  heksadesimal.  Oleh  sebab  itu,  sebelum  memahami
+        mekanisme pengalamatan memori, kalian harus memahami terlebih
+        dahulu  tentang  sistem  bilangan  heksadesimal.  Sebaiknya,  kalian
+        mempelajari  ini  setelah  memahami  sistem  bilangan  yang  dibahas
+        dalam unit Berpikir Komputasional buku ini.
+
+
+
+            1.Sistem Heksadesimal
+
+
+
+
+            Sistem heksadesimal menggunakan 16 macam simbol, yaitu 0, 1, 2,
+
+        3, 4, 5, 6, 7, 8, 9, A, B, C. D, E, dan F. Huruf-huruf A, B, C, D, E, F berturut-
+        turut  nilainya  adalah  10,  11,  12,  13,  14,  15.  Sistem  heksadesimal  ini
+
+        biasanya digunakan di beberapa komputer, misalnya IBM System/360
+        (Gambar  4.6),  Data  General  Nova,  PDP  —  1  1  DEC,  Honeywell,  serta
+
+        beberapa          komputer           mini       dan       mikro.       Sistem        heksadesimal
+        mengorganisasikan  memori  utama  ke  dalam  suatu  byte  yang  terdiri
+
+        atas 8 bit (binary digit). Setiap byte digunakan untuk menyimpan satu
+        karakter alfanumerik yang dibagi dalam dua grup setiap bagian 4 bit.
+
+        Jika satu byte dibentuk dari dua
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                             10]]></page><page Index="22"><![CDATA[grup 4 bit, setiap bagian 4 bit disebut nibble. Empat bit pertama disebut
+           high-ordernibble dan 4 bit kedua disebut  low-order nibble.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                       Tabel   Aturan Konversi pada Heksadesimal Ukuran 4 Bit
+
+
+
+                                       Posisi Digit           Nilai
+                                           (Dari            Tempat
+
+
+                                      1                  160 = 1
+                                      2                  161 = 16
+                                      3                  162 = 256
+                                      4                  163 = 4096
+                                      5                  164 = 65536
+
+
+           Contoh:
+
+              1.A16 = 10
+             2.1A16 = 26
+
+
+
+           A. Konversi Bilangan Biner ke Heksadesimal
+                 Ketika  melakukan  konversi  bilangan  biner  ke  heksadesimal  (16  =  24),
+
+           setiap 4 angka biner ekuivalen (setara) dengan satu angka heksadesimal.
+           Contoh perhitungannya dapat dilihat
+
+
+
+
+
+
+                                                           11]]></page><page Index="23"><![CDATA[B  . D   a  m    p  a  k    P o  s  i t i f   d a n     N  e  g  a  t i f
+                       B.Dampak Positif dan Negatif
+                       B.Dampak Positif dan Negatif
+                       G   l o b   a  l i s a s  i
+                       Globalisasi
+                       Globalisasi
+
+
+
+
+
+
+
+         Contoh
+
+         Perhitungannya                Contoh        Perhitungan                       Hasil
+                                                          nya
+
+
+
+
+                                        10011102     100 1110         400000000000
+                                                     4 14(E)
+
+
+
+
+
+
+         B. Konversi Bilangan Desimal ke Heksadesimal
+               Konversi  bilangan  desimal  ke  hexadesimal  dapat  dilakukan  dengan
+
+         membagi  bilangan  desimal  dengan  16,  hingga  tidak  bisa  dibagi  lagi.
+         Contoh perhitungannya dapat dilihat pada Tabel 4.3.
+         Tabel Contoh Konversi Bilangan Desimal ke Heksadesimal
+
+         Contoh
+         Perhitungannya
+                                            Contoh        Perhitungan                       Hasil
+                                                               nya
+
+
+
+                                                         423/16 = 26
+                                                         sisa 7
+                                                42310    26/16 = 1 sisa    1A716
+                                                         10
+                                                         1/16 = 0 sisa 1
+                                                         Nilai Desimal 1
+
+
+
+         C. Konversi Bilangan Heksadesimal ke Desimal
+                 Konversi  bilangan  heksadesimal  ke  desimal  menggunakan  perkalian
+
+         setiap  bilangan  dengan  basis  yang  dipangkatkan  sesuai  urutannya,
+         kemudian  hasilnya  dijumlahkan.  Contoh  perhitungannya  dapat  dilihat
+         pada Tabel
+
+                                       Contoh      Perhitun                 Hasil
+
+                                          5016     (5 x 161 )       8010
+                                                         (0
+
+
+
+
+          t
+
+                                                           12]]></page><page Index="24"><![CDATA[C  . T  r a  d  i s i   N  y  a  n  e  u  t    d a  r i   G  a  r u  t
+                       C.Tradisi Nyaneut dari Garut
+                       C.Tradisi Nyaneut dari Garut
+
+
+
+
+
+
+
+
+
+
+           D. Konversi Bilangan Heksadesimal ke Biner
+                Untuk  konversi  bilangan  heksadesimal  ke  biner,  setiap  1  angka
+
+          heksadesimal  ekuivalen  dengan  4  angka  biner.  Konversi  setiap  digit
+          bilangan  heksadesimal  ke  bilangan  biner  4  digit,  kemudian  gabungkan.
+
+          Jika terdapat digit 0 di depan hasil penggabungan bilangan biner,  boleh
+          dihilangkan. Sebagai contoh 001002 = 1002. Contoh perhitungannya dapat
+          dilihat pada Tabel  Contoh Konversi Bilangan Heksadesimal ke Biner
+
+
+
+                             Contoh                  Perhitungannya                       Hasil
+
+
+
+
+
+                                         4816      4 8                                       10010002
+                                                  0100 1000
+
+
+              Selain biner, komputer juga menggunakan sistem heksadesimal. Hal ini
+          dilakukan  untuk  mempersingkat  notasi.  Sebagai  contoh  untuk
+
+          melambangkan bilangan 32 bit ditunjukan pada Tabel
+
+
+
+                       Biner                          Desimal                     Heksadesimal
+
+
+
+            1010000000010100000                          1342876542 500AAB7E
+
+
+
+
+
+
+             2. Pengalamatan Memori dengan Heksadesima
+
+                  Alamat  memori  komputer  biasanya  ditampilkan  dalam  bentuk
+
+          heksadesimal  yang  digunakan  komputer  saat  menyimpan  data.  Setiap
+          kali sepotong informasi atau data disimpan, komputer harus menghitung
+          di  mana  data  akan  disimpan  dalam  memori,  berdasarkan  segmen  dan
+          alamat dari hard drive. Alamat memori ditampilkan sebagai dua bilangan
+
+          heksadesimal, sebagai contoh 0000:0008. Bilangan heksa yang pertama
+          disebut alamat segmen, sedangkan bilangan kedua disebut alamat offset.
+
+          Sebenarnya,  alamat  fisik  pada  perangkat  keras  hanya  terdiri  atas  satu
+          bilangan heksadesimal.
+
+
+
+                                                           13]]></page><page Index="25"><![CDATA[S
+
+                            M
+                                                                i
+                                                              l
+                                                             i
+                                                       i
+                                         a
+                                            h
+                                               a
+                                                  m
+                                 e
+                                    m
+                                                                      A
+
+                                                                         s
+                                                                             h
+                                                                            i
+                       D
+                           .
+                                                                 h
+                       D.Memahami Silih Asih
+                       D.Memahami Silih Asih
+       Namun,  untuk  memudahkan  dalam  proses  pengaksesan  data  pada
+       memori agar proses perhitungan akan jadi lebih cepat, digunakan dua
+       bilangan heksadesimal.
+                                 Alamat                                    Data Yang
+                                Memory                                     Tersimpan
+
+
+                           0000:000A                                   7
+
+
+
+
+
+                           0001:000B                                  17
+
+
+
+
+
+                           0001:000F                                  34
+
+
+
+
+
+                           0000:000D                                  20
+
+
+
+
+
+                           0001:000E                                  39
+
+
+
+
+       Jika  dikaitkan  dengan  matriks,  pengalamatan  memori  dianalogikan
+       sebagai  matriks  dua  dimensi  dimana  alamat  segmen  ialah  barisnya,
+
+       sedangkan alamat offset ialah kolomnya
+
+
+                               000A         000B        000C         000D        000E         000F
+
+
+                     0           7                                    20
+
+
+
+                     1                       17                                   39           34
+
+
+
+
+
+
+
+
+
+
+                                                           14]]></page><page Index="26"><![CDATA[Ayo Lakukan
+
+
+
+                  Kerjakan Kuis!!!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                             ini
+                             ini
+                             ini
+                             ini
+      Klik Ikon QUIZZ disamping
+      Klik Ikon QUIZZ disamping
+      Klik Ikon QUIZZ disamping
+      Klik Ikon QUIZZ disamping
+                           ??
+                           ??
+                          ??
+                          ??
+    untuk mengerjakan kuis
+    untuk mengerjakan kuis
+    untuk mengerjakan kuis
+    untuk mengerjakan kuis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                           15]]></page><page Index="27"><![CDATA[P P Central Pro
+                       PERTEMUAN 3cessing Unit
+                                T
+                                   E
+                          E
+                             R
+
+                                               A
+                                                  N
+                                      M
+                                                       3
+                                           U
+                                   E
+                                                       3
+                                T
+                          E
+                             R
+                                               A
+                                                  N
+                                           U
+                                      M
+
+                       S S u b  j u  d  u   l :   S i l i h   A s u  h    -
+                       Subjudul: Silih Asuh -
+
+                                                                          -
+                                                                     h
+
+                                j
+                                                                  u
+                                  u
+                                        u
+                                                       h
+
+                                     d
+                                             :
+                                            l
+
+                          u
+                                                               s
+                                                    l
+                                                   i
+                                                            A
+                                                      i
+                             b
+                                                S
+                       B B e l a  j a  r   d a  r  i   K e  s e  n  i a  n    S u   r a  k    I b r a
+                       Belajar dari Kesenian Surak Ibraa
+
+          Central Processing Unit (CPU) adalah otak dari sebuah komputer, yang
+                                                     K
+                                                                         n
+                                                                                                  r
+                                                                                               b
+                                                                                    r
+                                                                 n
+                                                            s
+                                                                                u
+                                                              e
+
+                                                                             S
+
+                                                                      a
+                                                                                             I
+                                                                    i
+                                                                                      a
+                                                         e
+                                                                                         k
+                                  j
+                                   a
+                                       r
+                          e
+                             l
+                               a
+                                                r
+                                                   i
+
+
+                                          d
+                                             a
+     berisi  semua  sirkuit  yang  dibutuhkan  untuk  memproses  input,
+     menyimpan  data  dan  hasil  keluaran.  CPU  selalu  mengikuti  instruksi
+     program  komputer  yang  memberitahukan  data  mana  yang  harus
+     diproses  dan  bagaimana  memprosesnya.  Misalnya,  program  kalkulator
+     sederhana mungkin memerintahkan CPU untuk mengambil dua angka, 2
+     dan 2, menambahkannya, dan mengirimkan kembali hasilnya. CPU dapat
+     memproses  setiap  instruksi  program  komputer  dengan  mudah  karena
+     ada Control Unit (CU) dan Arithmetic Logic Unit (ALU). CU tahu bagaimana
+     menafsirkan  instruksi  program,  sedangkan  ALU  tahu  bagaimana
+     menambahkan  angka.  Dengan  penggabungan  CU  dan  ALU,  CPU  dapat
+     memproses  program  yang  jauh  lebih  kompleks  daripada  kalkulator
+     sederhana.
+
+
+             Secara  fisik,  CPU  adalah  sirkuit  terintegrasi  atau  yang  juga  dikenal
+     dengan  nama  chip.  Dengan  kata  lain,  CPU  merupakan  sirkuit  terpadu
+     yang  mengintegrasikan  jutaan  atau  miliaran  komponen  listrik  kecil,
+     mengaturnya,  dan  menyesuaikan  semuanya  dalam  sebuah  kotak  yang
+     ringkas.  CPU  sendiri  memiliki  beberapa  lapisan  (layer)  yang  bisa
+     divisualisasikan  seperti  pada  Gerbang  sirkuit  dan  logika  merupakan
+     bentuk  abstraksi  dalam  pengaturan  operasi  dari  CPU,  sedangkan  chip
+     merupakan bentuk fisiknya.
+                                                             16]]></page><page Index="28"><![CDATA[Secara  abstraksi,dalam  melakukan  perhitungan,CPU  mengombinasikan
+
+     berbagai gerbang logika menjadi sebuah gerbang sirkuit. Gerbang logika
+     bekerja pada bilangan biner (hanya terdapat 2 kode bilangan biner yaitu,
+
+     angka  1  dan  0)  dengan  cara  mengambil  dua  input  biner,  melakukan
+
+     operasi  pada  mereka,  dan  mengembalikan  output.  Ada  tujuh  jenis
+     Gerbang logika, yaitu OR, NOR, AND, NAND, XOR, XNOR, dan NOT
+
+
+
+
+
+
+
+
+
+
+
+               Input 1   Input 2      OR      NOR       AND        NAND      XOR        XNOR         NOT
+                                                                                                   (Input 1)
+
+                 0          0          0         1          0         1          0          1         1
+
+
+
+                 0          1          1         0          0         1          1          0         1
+
+
+
+                 1          0          1         0          0         1          1          0         0
+
+
+                 1          1          1         0          1         0          0          1         0
+
+
+        Seperti disebutkan sebelumnya, kalian bisa menggabungkan beberapa
+
+     gerbang logika untuk membentuk sebuah sirkuit ialah sirkuit yang terdiri
+     atas gabungan dua buah gerbang logika yang kemudian diikuti dengan
+
+     tabel logikanya.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                           17]]></page><page Index="29"><![CDATA[Input                                   Output
+
+
+                      A                    B                   X                   Y
+
+                                       0                   0                    0                   0
+
+                                       1                   0                    1                   0
+
+
+                                       0                   1                    1                   0
+
+                                       1                   1                    0                   1
+
+
+
+
+
+      Kalian bahkan dapat menggabungkan beberapa gerbang logika untuk
+      membuat  rangkaian  yang  melakukan  perhitungan  matematika
+
+      sederhana, misalnya kita akan membuat operasi pertambahan C = A + B,
+
+      sebagai  contoh  A  =  3  dan  B  =  2.  Sebelum  dapat  melakukan  operasi
+      penjumlahan  ini,  kalian  harus  mengubah  bilangan  A  dan  B  ke  dalam
+
+      bilangan biner dua digit, seperti terlihat pada Tabel 4.14. Kalian sudah
+
+      belajar bilangan biner di kelas VII, bukan?   Tabel Logika untuk Operasi
+      Penjumlahan
+                                                          Input                   Output
+
+
+                                                    A                B               C
+
+                              Nilai                 3                2               5
+                              D   i   l
+                              Nilai Biner       A1A0 11          B1B0 10       C2C1C0 101
+
+
+      Berikut  ialah  penggabungan  gerbang  logika  yang  menghasilkan  nilai
+      yang sama.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                           18]]></page><page Index="30"><![CDATA[C. Kesimpulan
+                       C  .   K e  s  i m   p  u   l a n
+                       C. Kesimpulan
+
+
+
+
+
+
+          1.Komponen Sistem Komputer
+
+       Sistem  komputer  merupakan  suatu  kesatuan  yang  terdiri  atas
+
+       perangkat keras (hardware), perangkat lunak (software), dan pengguna
+       (brainware)  yang  saling  bekerja  sama  untuk  mengolah  data  menjadi
+
+       informasi. Perangkat keras berfungsi sebagai alat fisik yang digunakan
+       untuk  menerima  masukan,  memproses  data,  menyimpan  data,  dan
+
+       menghasilkan  keluaran.  Perangkat  lunak  berisi  instruksi  yang
+
+       mengatur kerja komputer, sedangkan brainware adalah manusia yang
+       mengoperasikan  komputer.  Ketiga  komponen  tersebut  harus  bekerja
+
+       secara terpadu agar komputer dapat berfungsi dengan baik.
+         2.Sistem Heksadesimal
+
+       Sistem  heksadesimal  adalah  sistem  bilangan  berbasis  16  yang
+
+       menggunakan simbol angka 0–9 dan huruf A–F, di mana A bernilai 10
+
+       dan F bernilai 15. Sistem ini digunakan dalam komputer karena lebih
+       ringkas  dibandingkan  bilangan  biner  yang  terdiri  dari  angka  0  dan  1.
+
+       Setiap  satu  digit  heksadesimal  mewakili  empat  digit  biner,  sehingga
+       penulisan  data  dan  alamat  memori  menjadi  lebih  sederhana,  mudah
+
+       dibaca, dan lebih efisien. Oleh karena itu, sistem heksadesimal banyak
+
+       digunakan dalam representasi data dan alamat memori komputer.
+         3.Pengalamatan Memori
+
+       Pengalamatan memori merupakan cara komputer menentukan lokasi
+
+       penyimpanan  data  di  dalam  memori.  Setiap  data  yang  disimpan
+       memiliki  alamat  tertentu  agar  dapat  ditemukan  dan  digunakan
+
+       kembali dengan cepat. Alamat memori biasanya ditulis dalam bentuk
+
+       heksadesimal  yang  terdiri  atas  segmen  dan  offset.  Dengan  adanya
+       sistem        pengalamatan              memori,         komputer           dapat        menyimpan,
+
+       mengakses,  serta  mengelola  data  secara  teratur  dan  efisien.
+
+       Pengalamatan  memori  menjadi  bagian  penting  dalam  proses
+       penyimpanan dan pengambilan data pada sistem komputer.
+
+
+
+
+
+
+
+
+
+                                                           19]]></page><page Index="31"><![CDATA[4.Central Processing Unit (CPU)
+
+      CPU  (Central  Processing  Unit)  merupakan  pusat  pengolahan  data  dan
+      pengendali seluruh aktivitas komputer sehingga sering disebut sebagai
+
+      otak  komputer.  CPU  bertugas  menjalankan  instruksi  program,
+
+      mengolah data, dan mengatur komunikasi antar komponen komputer.
+      CPU terdiri atas Control Unit (CU) yang mengendalikan jalannya sistem,
+
+      Arithmetic  Logic  Unit  (ALU)  yang  melakukan  operasi  perhitungan  dan
+
+      logika,  serta  Register  yang  menyimpan  data  sementara  selama  proses
+      pengolahan            berlangsung.           Tanpa        CPU,       komputer           tidak      dapat
+
+      menjalankan  program  maupun  memproses  data  yang  diberikan
+
+      pengguna.
+        5.Gerbang Logika
+
+      Gerbang logika merupakan rangkaian elektronik dasar yang digunakan
+      CPU  untuk  melakukan  operasi  logika  dan  pengolahan  data  biner.
+
+      Gerbang  logika  bekerja  menggunakan  dua  nilai,  yaitu  0  (False)  dan  1
+      (True).  Beberapa  jenis  gerbang  logika  yang  umum  digunakan  adalah
+
+      AND, OR, NOT, NAND, NOR, XOR, dan XNOR. Gerbang-gerbang tersebut
+
+      dapat  digabungkan  menjadi  rangkaian  yang  lebih  kompleks  untuk
+      melakukan  berbagai  proses  perhitungan  dan  pengambilan  keputusan
+
+      dalam  komputer.  Seluruh  proses  yang  dilakukan  CPU  pada  dasarnya
+
+      dibangun dari kombinasi berbagai gerbang logika.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                           20]]></page><page Index="32"><![CDATA[Saatnya mengerjakan
+
+
+                               KUIS!!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                     Klik Ikon disamping ini
+                                                                     Klik Ikon disamping ini
+                                                                     Klik Ikon disamping ini
+                                                                     Klik Ikon disamping ini
+                                                                  untuk mengerjakan Kuis
+                                                                  untuk mengerjakan Kuis
+                                                                                        !!
+                                                                                        !!
+                                                                                        !!
+                                                                  untuk mengerjakan Kuis
+                                                                  untuk mengerjakan Kuis
+                                                                                        !!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                           15]]></page><page Index="33"><![CDATA[Glosarium
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                       p
+                                                    e
+                                                           d
+                                                         a
+                                                  K
+                                            a
+                                         k
+
+                                              n
+                                                              a
+                                                                          t
+                                                                        s
+                                                                              n
+                                                                            e
+                                                                       i
+
+
+                                                                     s
+                                                                  A
+                                a
+                        y
+                                  n
+                              T
+
+                          o
+                                     y
+                     A
+                                       a
+                     Ayo Tanyakan Kepada  Asisten
+                           r
+                                                                 g
+
+                            u
+                                                                           e
+                     G
+                                                                        g
+                     Guru,dengan klik icon google
+                                                                          l
+                                                                   o
+                        u
+                                                                      o
+                                                             n
+                                                k
+
+                                                  l
+                                   e
+                                          a
+                                       g
+                                            n
+                                     n
+                                                   i
+                               ,
+                                                         c
+                                                           o
+                                                        i
+                                d
+                                                    k
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                           22]]></page><page Index="34"><![CDATA[Daftar Pusaka
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          1.Aplikasi Tutorial. (2019). Cara kerja komputer secara umum [Video].
+            YouTube. https://www.youtube.com/watch?v=S-4NfYH4VDg
+
+         2.Beekman, G. (2012). Digital planet: Tomorrow's technology and you.
+
+            Prentice Hall.
+         3.HowStuffWorks. (2021). Bagaimana cara kerja algoritma routing.
+
+            https://computer.howstuffworks.com/routing-algorithm.htm
+
+         4.Vic, F.-W. (2005). How computers work: The CPU and memory.
+            https://homepage.cs.uri.edu/faculty/wolfe/book/Readings/Reading0
+
+            4.htm
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                           23]]></page><page Index="35"><![CDATA[N
+                                                      Y
+                                       PENYUSUN
+                                            E
+                                                                      U
+                                                                            N
+                                                            U
+                                                                 S
+                                       PENYUSUN
+                                       P
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                   R   i s k a    D w   i   K u  r n  i a  t i n a  .
+                                   Riska Dwi Kurniatina.
+
+
+
+
+                        PENDIDIKAN TEKNOLOGI INFORMASI
+                        P E  N  D  I D I K A  N    T E K  N  O  L O  G  I   I N F O  R M   A S  I
+                          INSTITUT PENDIDIKAN INDONESIA
+                          I N S  T I T U  T    P E N  D  I D I K A  N    I N D O  N  E  S I A
+                                                               6
+                                                             2
+                                                        2
+                                                        2026
+                                                          0
+
+
+
+
+
+
+
+
+                                                           24]]></page><page Index="36"><![CDATA[Teruslah belajar dan
+
+
+                                       semangat mengarungi
+
+                                Samudra Ilmu Pengetahuan..!!]]></page></pages></Search>
